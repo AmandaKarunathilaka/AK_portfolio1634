@@ -81,7 +81,6 @@ export default function Skills() {
         { name: "MySQL", icon: <SiMysql className="text-blue-500" /> },
         { name: "MongoDB", icon: <SiMongodb className="text-green-500" /> },
         { name: "Supabase", icon: <SiSupabase className="text-green-500" /> },
-        { name: "ChromaDB", icon: <Layers className="text-orange-400" /> },
       ],
     },
     {
@@ -93,6 +92,7 @@ export default function Skills() {
         { name: "OpenAI API", icon: <Cpu className="text-green-400" /> },
         { name: "Function Calling", icon: <Workflow className="text-sky-400" /> },
         { name: "LangChain", icon: <Layers className="text-teal-400" /> },
+        { name: "ChromaDB", icon: <Layers className="text-orange-400" /> },
         { name: "Prompt Engineering", icon: <MessageSquare className="text-amber-300" /> },
         { name: "Machine Learning", icon: <Brain className="text-purple-400" /> },
       ],

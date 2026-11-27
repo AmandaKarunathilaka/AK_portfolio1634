@@ -94,10 +94,11 @@ export const translations: Record<Language, Record<string, any>> = {
       titlePrefix: "Technical",
       titleSuffix: "Skills",
       subtitle: "Technologies, frameworks, and tools I leverage to build efficient, scalable, and intuitive software applications.",
-      catLanguages: "Languages & Core",
-      catFrontend: "Frontend & Web Tech",
-      catBackend: "Backend & AI",
-      catTools: "Tools & Ecosystem",
+      catLanguages: "Programming Languages",
+      catFrontend: "Frontend Technologies",
+      catBackend: "Backend Technologies",
+      catAI: "AI Technologies",
+      catTools: "Tools & Platforms",
     },
     // Projects Section
     projectsSection: {
@@ -221,10 +222,11 @@ export const translations: Record<Language, Record<string, any>> = {
       titlePrefix: "技術",
       titleSuffix: "スキル",
       subtitle: "効率的で拡張性が高く、直感的なソフトウェアを構築するために活用している言語・フレームワーク・ツール。",
-      catLanguages: "プログラミング言語 & 基礎",
-      catFrontend: "フロントエンド & Web技術",
-      catBackend: "バックエンド & AI",
-      catTools: "開発ツール & エコシステム",
+      catLanguages: "プログラミング言語",
+      catFrontend: "フロントエンド技術",
+      catBackend: "バックエンド技術",
+      catAI: "AI技術",
+      catTools: "ツール & プラットフォーム",
     },
     // Projects Section
     projectsSection: {
