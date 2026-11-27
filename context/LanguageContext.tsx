@@ -94,7 +94,7 @@ export const translations: Record<Language, Record<string, any>> = {
       titlePrefix: "Technical",
       titleSuffix: "Skills",
       subtitle: "Technologies, frameworks, and tools I leverage to build efficient, scalable, and intuitive software applications.",
-      catLanguages: "Programming Languages",
+      catLanguages: "Languages and Web technologies",
       catFrontend: "Frontend Technologies",
       catBackend: "Backend Technologies",
       catAI: "AI Technologies",
