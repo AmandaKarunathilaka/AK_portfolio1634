@@ -201,6 +201,7 @@ export const translations: Record<Language, Record<string, any>> = {
           period: "2026年5月 - 2026年9月",
           skills: ["イベント企画", "チームワーク", "コミュニケーション", "ドキュメント作成"],
         },
+        
         {
           title: "副幹事 (Assistant Secretary)",
           subtitle: "LNBTI ITクラブ",
