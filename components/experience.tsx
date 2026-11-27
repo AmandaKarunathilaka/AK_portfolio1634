@@ -14,7 +14,7 @@ export default function ExperienceTree() {
   return (
     <section
       id="experience"
-      className="relative w-full min-h-screen bg-gradient-to-b from-[#0A1931] via-[#1A3D63] to-[#0A1931] py-20 flex justify-center text-[#F6FAFD]"
+      className="relative w-full min-h-screen bg-linear-to-b from-[#0A1931] via-[#1A3D63] to-[#0A1931] py-20 flex justify-center text-[#F6FAFD]"
     >
       <div className="relative w-full max-w-5xl">
 
@@ -24,7 +24,7 @@ export default function ExperienceTree() {
         </h2>
 
         {/* 🌳 Tree Trunk */}
-        <div className="absolute left-1/2 transform -translate-x-1/2 w-[3px] h-full bg-[#4A7FA7] opacity-40" />
+        <div className="absolute left-1/2 transform -translate-x-1/2 w-0.75 h-full bg-[#4A7FA7] opacity-40" />
 
         {experiencesList.map((exp: any, index: number) => {
           const side = sides[index % sides.length];
@@ -37,7 +37,7 @@ export default function ExperienceTree() {
             >
               {/* 🌿 Branch Line */}
               <div
-                className={`absolute top-1/2 w-24 h-[2px] bg-[#4A7FA7] opacity-40 ${
+                className={`absolute top-1/2 w-24 h-0.5 bg-[#4A7FA7] opacity-40 ${
                   side === "left" ? "right-1/2" : "left-1/2"
                 }`}
               />

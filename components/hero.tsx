@@ -34,7 +34,7 @@ export default function Hero() {
         min-h-screen
         flex items-center justify-center
         pt-28 pb-16 px-6
-        bg-gradient-to-b
+        bg-linear-to-b
         from-[#0A1931] via-[#1A3D63] to-[#0A1931]
         text-[#F6FAFD]
         relative overflow-hidden
@@ -98,14 +98,14 @@ export default function Hero() {
           {/* Heading */}
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold leading-tight tracking-tight text-[#F6FAFD]">
             {t("hero.greeting")}{" "}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#B3CFE5] via-[#4A7FA7] to-[#B3CFE5]">
+            <span className="text-transparent bg-clip-text bg-linear-to-r from-[#B3CFE5] via-[#4A7FA7] to-[#B3CFE5]">
               {language === "en" ? "I'm" : ""}
             </span>{" "}
             {t("hero.name")}
           </h1>
 
           {/* Role & Description */}
-          <div className="text-lg md:text-xl font-medium text-[#B3CFE5] min-h-[28px]">
+          <div className="text-lg md:text-xl font-medium text-[#B3CFE5] min-h-7">
             <TypeAnimation
               key={language}
               sequence={roleSequence}

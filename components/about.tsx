@@ -35,7 +35,7 @@ export default function About() {
       id="about"
       className="
       py-24
-      bg-gradient-to-b
+      bg-linear-to-b
       from-[#0A1931]
       via-[#1A3D63]
       to-[#0A1931]

@@ -12,44 +12,92 @@ export interface Project {
 }
 
 export const projectsData: Project[] = [
-  {
-    id: "ridelink",
-    title: {
-      en: "RideLink - Car Pooling System",
-      ja: "RideLink - 相乗り（カープール）システム",
+    {
+      id: "creativeagent",
+      title: {
+        en: "Creative Agency Agents - Multi-Agent AI Marketing System",
+        ja: "Creative Agency Agents - マルチエージェントAIマーケティングシステム",
+      },
+      subtitle: {
+        en: "Python + OpenAI API + LangChain + ChromaDB + Gradio",
+        ja: "Python + OpenAI API + LangChain + ChromaDB + Gradio",
+      },
+      period: "2026",
+      description: {
+        en: "A 6-agent AI system that turns a company PDF and a plain-English request into a complete marketing campaign: poster, script, and video.",
+        ja: "企業のPDFと自然言語のリクエストから、ポスター・脚本・動画を含むマーケティングキャンペーンを自動生成する6エージェント型AIシステム。",
+      },
+      longDescription: {
+        en: "Creative Agency Agents is a multi-agent system in which a Planner agent orchestrates specialist agents to produce an end-to-end marketing campaign. Using OpenAI function calling, the Planner decides which specialist to invoke and passes results between them. A RAG pipeline built with LangChain and ChromaDB grounds every campaign decision in the client's own documents, and the final assets are rendered locally and delivered automatically by email.",
+        ja: "Creative Agency Agentsは、プランナーエージェントが複数の専門エージェントを統括し、マーケティングキャンペーンを一貫して生成するマルチエージェントシステムです。OpenAIのFunction Callingにより、プランナーが適切な専門エージェントを動的に呼び出し、結果を受け渡します。LangChainとChromaDBによるRAGで、クライアント固有の資料に基づいた意思決定を行い、完成した素材はローカルで生成され、メールで自動送信されます。",
+      },
+      features: {
+        en: [
+          "Planner agent dynamically invokes specialist agents via OpenAI function calling",
+          "RAG with LangChain and ChromaDB grounds decisions in client-specific documents",
+          "Automated poster generation through image generation models",
+          "Local video rendering with MoviePy",
+          "Automated email delivery of final campaign assets",
+          "Gradio web interface for PDF upload and plain-English requests",
+        ],
+        ja: [
+          "OpenAI Function Callingによる専門エージェントの動的な呼び出し",
+          "LangChainとChromaDBによるRAGで、クライアント資料に基づいた意思決定",
+          "画像生成モデルによるポスターの自動生成",
+          "MoviePyによるローカル動画レンダリング",
+          "完成したキャンペーン素材のメール自動送信",
+          "PDFアップロードと自然言語リクエストに対応したGradio Webインターフェース",
+        ],
+      },
+      skills: [
+        "Python",
+        "Multi-Agent Systems",
+        "OpenAI API",
+        "Function Calling",
+        "RAG",
+        "LangChain",
+        "ChromaDB",
+        "Gradio",
+        "MoviePy",
+      ]
     },
-    subtitle: {
-      en: "Node.js + Express + MongoDB + React + Tailwind CSS",
-      ja: "Node.js + Express + MongoDB + React + Tailwind CSS",
-    },
-    period: "2026",
-    description: {
-      en: "A modern carpooling web application connecting commuters for shared rides, reduced costs, and eco-friendly travel.",
-      ja: "通勤者を接続して相乗りを提供し、交通費削減と環境に優しい移動を実現するモダンなカープールWebアプリ。",
-    },
-    longDescription: {
-      en: "RideLink is a comprehensive full-stack carpooling platform designed to simplify daily commuting. Built with a scalable Node.js/Express REST API and a high-performance MongoDB database, it allows users to publish ride offers, search for available routes, manage ride bookings in real-time, and securely manage user authentication.",
-      ja: "RideLinkは毎日の通勤を簡略化するために設計された包括的なフルスタック相乗りプラットフォームです。拡張性の高いNode.js/Express REST APIとMongoDBで構築され、乗車の募集、ルート検索、リアルタイムでの予約管理、セキュアなユーザー認証機能を提供します。",
-    },
-    features: {
-      en: [
-        "JWT-based Secure Authentication & User Roles",
-        "Real-time Route Matching & Ride Creation",
-        "Interactive Booking & Seat Reservation System",
-        "Responsive Glassmorphism UI built with React & Tailwind CSS",
-        "MongoDB aggregation for efficient geospatial ride queries",
-      ],
-      ja: [
-        "JWTベースのセキュアなユーザー認証と権限管理",
-        "リアルタイムルートマッチング＆相乗り募集作成",
-        "直感的な座席予約・管理システム",
-        "ReactとTailwind CSSによるガラスモルフィズムUI",
-        "MongoDBアグリゲーションによる効率的な位置情報クエリ",
-      ],
-    },
-    skills: ["Node.js", "Express", "MongoDB", "REST API", "React", "Tailwind CSS", "JWT", "Full-stack Development"],
-    githubUrl: "https://github.com/AmandaKarunathilaka",
-  },
+    {
+      id: "ridelink",
+      title: {
+        en: "RideLink - Car Pooling System",
+        ja: "RideLink - 相乗り（カープール）システム",
+      },
+      subtitle: {
+        en: "Node.js + Express + MongoDB + React + Tailwind CSS",
+        ja: "Node.js + Express + MongoDB + React + Tailwind CSS",
+      },
+      period: "2026",
+      description: {
+        en: "A modern carpooling web application connecting commuters for shared rides, reduced costs, and eco-friendly travel.",
+        ja: "通勤者を接続して相乗りを提供し、交通費削減と環境に優しい移動を実現するモダンなカープールWebアプリ。",
+      },
+      longDescription: {
+        en: "RideLink is a comprehensive full-stack carpooling platform designed to simplify daily commuting. Built with a scalable Node.js/Express REST API and a high-performance MongoDB database, it allows users to publish ride offers, search for available routes, manage ride bookings in real-time, and securely manage user authentication.",
+        ja: "RideLinkは毎日の通勤を簡略化するために設計された包括的なフルスタック相乗りプラットフォームです。拡張性の高いNode.js/Express REST APIとMongoDBで構築され、乗車の募集、ルート検索、リアルタイムでの予約管理、セキュアなユーザー認証機能を提供します。",
+      },
+      features: {
+        en: [
+          "JWT-based Secure Authentication & User Roles",
+          "Real-time Route Matching & Ride Creation",
+          "Interactive Booking & Seat Reservation System",
+          "Responsive Glassmorphism UI built with React & Tailwind CSS",
+          "MongoDB aggregation for efficient geospatial ride queries",
+        ],
+        ja: [
+          "JWTベースのセキュアなユーザー認証と権限管理",
+          "リアルタイムルートマッチング＆相乗り募集作成",
+          "直感的な座席予約・管理システム",
+          "ReactとTailwind CSSによるガラスモルフィズムUI",
+          "MongoDBアグリゲーションによる効率的な位置情報クエリ",
+        ],
+      },
+      skills: ["Node.js", "Express", "MongoDB", "REST API", "React", "Tailwind CSS", "JWT", "Full-stack Development"]
+      },
   {
     id: "portfolio-website",
     title: {
@@ -85,9 +133,8 @@ export const projectsData: Project[] = [
         "SEO最適化と読みやすいタイポグラフィ",
       ],
     },
-    skills: ["React", "Next.js", "Tailwind CSS", "Framer Motion", "TypeScript", "i18n"],
-    githubUrl: "https://github.com/AmandaKarunathilaka",
-  },
+    skills: ["React", "Next.js", "Tailwind CSS", "Framer Motion", "TypeScript", "i18n"]
+    },
   {
     id: "ai-chatbot",
     title: {
@@ -121,8 +168,7 @@ export const projectsData: Project[] = [
         "Webストリーミング対応の高速API統合",
       ],
     },
-    skills: ["Python", "Machine Learning", "NLP", "Flask", "Ollama"],
-    githubUrl: "https://github.com/AmandaKarunathilaka",
+    skills: ["Python", "Machine Learning", "NLP", "Flask", "Ollama"]
   },
   {
     id: "python-weather-system",

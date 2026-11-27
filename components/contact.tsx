@@ -108,7 +108,7 @@ export default function ContactSection() {
   return (
     <section
       id="contact"
-      className="w-full min-h-screen bg-gradient-to-b from-[#0A1931] via-[#1A3D63] to-[#0A1931] py-20 text-[#F6FAFD]"
+      className="w-full min-h-screen bg-linear-to-b from-[#0A1931] via-[#1A3D63] to-[#0A1931] py-20 text-[#F6FAFD]"
     >
       <div className="max-w-4xl mx-auto px-6">
         <h2 className="text-4xl font-bold text-center text-[#F6FAFD] mb-12">

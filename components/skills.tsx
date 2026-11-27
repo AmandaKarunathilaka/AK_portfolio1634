@@ -3,7 +3,6 @@
 import { motion } from "framer-motion";
 import {
   FaJava,
-  FaPython,
   FaReact,
   FaGitAlt,
   FaGithub,
@@ -27,7 +26,23 @@ import {
   SiRender,
   SiSupabase,
 } from "react-icons/si";
-import { Brain, Code2, Layout, Database, Wrench, Sparkles } from "lucide-react";
+import {
+  Brain,
+  Code2,
+  Layout,
+  Database,
+  Wrench,
+  Sparkles,
+  Bot,
+  Network,
+  Search,
+  Workflow,
+  Layers,
+  LayoutDashboard,
+  Film,
+  Cpu,
+  MessageSquare,
+} from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 
 export default function Skills() {
@@ -60,13 +75,26 @@ export default function Skills() {
       title: t("skillsSection.catBackend"),
       icon: <Database className="w-6 h-6 text-[#B3CFE5]" />,
       skills: [
+        { name: "Node.js", icon: <FaNodeJs className="text-emerald-500" /> },
+        { name: "Express.js", icon: <SiExpress className="text-white" /> },
+        { name: "REST APIs", icon: <Sparkles className="text-amber-300" /> },
         { name: "MySQL", icon: <SiMysql className="text-blue-500" /> },
         { name: "MongoDB", icon: <SiMongodb className="text-green-500" /> },
-        { name: "SupaBase", icon: <SiSupabase className="text-green-500" /> },
-        { name: "Node.js", icon: <FaNodeJs className="text-emerald-500" /> },
-        { name: "Express.js", icon: <SiExpress className="text-white-500" /> },
+        { name: "Supabase", icon: <SiSupabase className="text-green-500" /> },
+        { name: "ChromaDB", icon: <Layers className="text-orange-400" /> },
+      ],
+    },
+    {
+      title: t("skillsSection.catAI"),
+      icon: <Bot className="w-6 h-6 text-[#B3CFE5]" />,
+      skills: [
+        { name: "Multi-Agent Systems", icon: <Network className="text-cyan-400" /> },
+        { name: "RAG", icon: <Search className="text-emerald-400" /> },
+        { name: "OpenAI API", icon: <Cpu className="text-green-400" /> },
+        { name: "Function Calling", icon: <Workflow className="text-sky-400" /> },
+        { name: "LangChain", icon: <Layers className="text-teal-400" /> },
+        { name: "Prompt Engineering", icon: <MessageSquare className="text-amber-300" /> },
         { name: "Machine Learning", icon: <Brain className="text-purple-400" /> },
-        { name: "REST APIs", icon: <Sparkles className="text-amber-300" /> },
       ],
     },
     {
@@ -77,6 +105,8 @@ export default function Skills() {
         { name: "GitHub", icon: <FaGithub className="text-white" /> },
         { name: "Postman", icon: <SiPostman className="text-orange-400" /> },
         { name: "Figma", icon: <FaFigma className="text-pink-400" /> },
+        { name: "Gradio", icon: <LayoutDashboard className="text-orange-400" /> },
+        { name: "MoviePy", icon: <Film className="text-rose-400" /> },
         { name: "Vercel", icon: <SiVercel className="text-white" /> },
         { name: "Render", icon: <SiRender className="text-white" /> },
       ],
@@ -88,7 +118,7 @@ export default function Skills() {
       id="skills"
       className="
         w-full min-h-screen py-24
-        bg-gradient-to-b from-[#0A1931] via-[#1A3D63] to-[#0A1931]
+        bg-linear-to-b from-[#0A1931] via-[#1A3D63] to-[#0A1931]
         text-[#F6FAFD] relative overflow-hidden
       "
     >
@@ -120,12 +150,18 @@ export default function Skills() {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: idx * 0.1 }}
               viewport={{ once: true }}
-              className="
+              className={`
                 p-6 rounded-2xl
                 bg-[#1A3D63]/50 backdrop-blur-md
                 border border-[#4A7FA7]/30 hover:border-[#4A7FA7]/60
                 shadow-xl transition-all duration-300
-              "
+                ${
+                  idx === skillCategories.length - 1 &&
+                  skillCategories.length % 2 === 1
+                    ? "md:col-span-2"
+                    : ""
+                }
+              `}
             >
               {/* Category Header */}
               <div className="flex items-center gap-3 mb-6 pb-3 border-b border-[#4A7FA7]/20">

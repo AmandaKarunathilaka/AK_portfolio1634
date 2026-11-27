@@ -54,8 +54,8 @@ export default function Navbar() {
 
               {/* Underline glow effect */}
               <span className="
-                absolute left-0 -bottom-1 w-0 h-[2px]
-                bg-gradient-to-r from-[#4A7FA7] to-[#B3CFE5]
+                absolute left-0 -bottom-1 w-0 h-0.5
+                bg-linear-to-r from-[#4A7FA7] to-[#B3CFE5]
                 transition-all duration-300
                 group-hover:w-full
               " />
